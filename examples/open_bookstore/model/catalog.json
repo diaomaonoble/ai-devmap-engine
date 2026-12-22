@@ -1,0 +1,192 @@
+{
+  "bundle_id": "open-bookstore-demo",
+  "entities": [
+    {
+      "id": "entity.book",
+      "logical_name": "book",
+      "label": "Book (图书)",
+      "description": "Catalog book record"
+    },
+    {
+      "id": "entity.member",
+      "logical_name": "member",
+      "label": "Member (读者)",
+      "description": "Library member account"
+    },
+    {
+      "id": "entity.loan",
+      "logical_name": "loan",
+      "label": "Loan (借阅记录)",
+      "description": "Book borrowing transaction"
+    }
+  ],
+  "fields": [
+    {
+      "id": "entity.book.isbn",
+      "entity_id": "entity.book",
+      "logical_name": "isbn",
+      "label": "ISBN",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": true
+      },
+      "technical": {
+        "field_type": "string",
+        "api_property": "isbn_code",
+        "lookup_targets": [],
+        "options": []
+      },
+      "semantic": {
+        "status": "evidence_backed",
+        "definition": "Standard 13-digit book identifier.",
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    },
+    {
+      "id": "entity.book.title",
+      "entity_id": "entity.book",
+      "logical_name": "title",
+      "label": "Book Title",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": true
+      },
+      "technical": {
+        "field_type": "string",
+        "api_property": "book_title",
+        "lookup_targets": [],
+        "options": []
+      },
+      "semantic": {
+        "status": "evidence_backed",
+        "definition": "Display title of the book.",
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    },
+    {
+      "id": "entity.book.status_code",
+      "entity_id": "entity.book",
+      "logical_name": "status_code",
+      "label": "Legacy Status Code",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": true
+      },
+      "technical": {
+        "field_type": "enum",
+        "api_property": "status_code",
+        "lookup_targets": [],
+        "options": [
+          {
+            "value": 1,
+            "label": "available"
+          },
+          {
+            "value": 2,
+            "label": "checked_out"
+          }
+        ]
+      },
+      "semantic": {
+        "status": "unknown",
+        "definition": null,
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    },
+    {
+      "id": "entity.member.member_no",
+      "entity_id": "entity.member",
+      "logical_name": "member_no",
+      "label": "Member Number",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": false
+      },
+      "technical": {
+        "field_type": "string",
+        "api_property": "member_no",
+        "lookup_targets": [],
+        "options": []
+      },
+      "semantic": {
+        "status": "metadata_only",
+        "definition": null,
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    },
+    {
+      "id": "entity.loan.book_id",
+      "entity_id": "entity.loan",
+      "logical_name": "book_id",
+      "label": "Borrowed Book",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": false
+      },
+      "technical": {
+        "field_type": "lookup",
+        "api_property": "book_id",
+        "lookup_targets": [
+          "book"
+        ],
+        "options": []
+      },
+      "semantic": {
+        "status": "evidence_backed",
+        "definition": "Foreign key pointing to entity.book.",
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    },
+    {
+      "id": "entity.loan.member_id",
+      "entity_id": "entity.loan",
+      "logical_name": "member_id",
+      "label": "Borrower Member",
+      "scope": {
+        "readonly_runtime": true,
+        "migration_selected": false
+      },
+      "technical": {
+        "field_type": "lookup",
+        "api_property": "member_id",
+        "lookup_targets": [
+          "member"
+        ],
+        "options": []
+      },
+      "semantic": {
+        "status": "evidence_backed",
+        "definition": "Foreign key pointing to entity.member.",
+        "evidence_refs": [
+          "ev.schema.001"
+        ]
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel.loan.book",
+      "kind": "lookup_target",
+      "source_field_id": "entity.loan.book_id",
+      "target_entity_id": "entity.book",
+      "target_in_catalog": true
+    },
+    {
+      "id": "rel.loan.member",
+      "kind": "lookup_target",
+      "source_field_id": "entity.loan.member_id",
+      "target_entity_id": "entity.member",
+      "target_in_catalog": true
+    }
+  ]
+}

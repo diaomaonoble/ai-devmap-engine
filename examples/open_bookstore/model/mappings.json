@@ -1,0 +1,84 @@
+{
+  "physical_tables": [
+    {
+      "id": "tbl_books_v2",
+      "name": "books_v2",
+      "logical_entity": "book",
+      "fields": [
+        {
+          "id": "col_isbn",
+          "name": "isbn_code",
+          "type": "string"
+        },
+        {
+          "id": "col_title",
+          "name": "book_title",
+          "type": "string"
+        },
+        {
+          "id": "col_status",
+          "name": "status_code",
+          "type": "int"
+        }
+      ]
+    }
+  ],
+  "logical_entities": [
+    {
+      "entity_id": "entity.book",
+      "physical_table_ids": [
+        "tbl_books_v2"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "source_field_id": "entity.book.isbn",
+      "source_property": "isbn_code",
+      "physical_targets": [
+        {
+          "table_id": "tbl_books_v2",
+          "columns": [
+            {
+              "field_id": "col_isbn",
+              "name": "isbn_code",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_field_id": "entity.book.title",
+      "source_property": "book_title",
+      "physical_targets": [
+        {
+          "table_id": "tbl_books_v2",
+          "columns": [
+            {
+              "field_id": "col_title",
+              "name": "book_title",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_field_id": "entity.book.status_code",
+      "source_property": "status_code",
+      "physical_targets": [
+        {
+          "table_id": "tbl_books_v2",
+          "columns": [
+            {
+              "field_id": "col_status",
+              "name": "status_code",
+              "type": "int"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

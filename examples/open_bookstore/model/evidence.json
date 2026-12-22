@@ -1,0 +1,12 @@
+{
+  "evidence": [
+    {
+      "id": "ev.schema.001",
+      "kind": "user_reported",
+      "synthetic": true,
+      "path": null,
+      "observed_at": "2026-01-01T00:00:00Z",
+      "scope": "Fictional OpenBookstore demo schema"
+    }
+  ]
+}

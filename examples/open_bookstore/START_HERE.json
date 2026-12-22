@@ -1,0 +1,12 @@
+{
+  "format": "ai-devmap-entry/1",
+  "demo": "OpenBookstore (100% fictional toy domain)",
+  "counts": {
+    "entities": 3,
+    "fields": 6,
+    "relations": 2,
+    "operations": 2,
+    "rules": 1
+  },
+  "safety": "Offline local contract; never connects to live databases."
+}

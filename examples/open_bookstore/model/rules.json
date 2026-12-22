@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "id": "rule.no_double_checkout",
+      "entity_ids": [
+        "entity.book",
+        "entity.loan"
+      ],
+      "field_ids": [
+        "entity.book.status_code"
+      ],
+      "statement": "A book with status_code=2 (checked_out) cannot be loaned again until returned."
+    }
+  ]
+}

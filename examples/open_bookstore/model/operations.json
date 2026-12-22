@@ -1,0 +1,29 @@
+{
+  "operations": [
+    {
+      "id": "op.checkout_book",
+      "family": "local",
+      "entity_ids": [
+        "entity.book",
+        "entity.loan"
+      ],
+      "field_ids": [
+        "entity.book.status_code",
+        "entity.loan.book_id"
+      ],
+      "description": "Mark a book checked_out and create a loan record."
+    },
+    {
+      "id": "op.search_catalog",
+      "family": "offline",
+      "entity_ids": [
+        "entity.book"
+      ],
+      "field_ids": [
+        "entity.book.isbn",
+        "entity.book.title"
+      ],
+      "description": "Read-only catalog lookup by ISBN or title."
+    }
+  ]
+}

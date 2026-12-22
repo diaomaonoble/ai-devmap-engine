@@ -1,0 +1,20 @@
+{
+  "dictionary_id": "dict-bookstore-v1",
+  "version": "1.0.0",
+  "synthetic": true,
+  "source": {
+    "title": "OpenBookstore Demo Dictionary",
+    "locator": "examples/open_bookstore/sample_dictionary.json",
+    "provided_by": "demo-maintainer",
+    "received_at": "2026-01-02T00:00:00Z"
+  },
+  "entries": [
+    {
+      "field_id": "entity.book.status_code",
+      "definition": "1 = available on shelf; 2 = currently checked out to a member.",
+      "expected_field_type": "enum",
+      "expected_api_property": "status_code",
+      "scope_note": "Synthetic demo calibration entry"
+    }
+  ]
+}

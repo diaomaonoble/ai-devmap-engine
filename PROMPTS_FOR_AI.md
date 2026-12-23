@@ -1,5 +1,17 @@
 # 给 AI 的精准接手提示词（PROMPTS_FOR_AI）
 
+<!-- DIRECT_DOWNLOAD_START -->
+## 📦 官方免 Git 直链下载（国内朋友可直接下载压缩包，带防篡改 SHA-256 校验）
+
+- **Release 发布页**：https://github.com/diaomaonoble/ai-devmap-engine/releases/tag/v1.0.0
+- **压缩包直链（20 KB）**：https://github.com/diaomaonoble/ai-devmap-engine/releases/download/v1.0.0/AI-DevMap-Engine-v1.0.0.zip
+- **校验文件直链**：https://github.com/diaomaonoble/ai-devmap-engine/releases/download/v1.0.0/CHECKSUMS.sha256
+- **整包 SHA-256**：`3CB76F3A7E352E9ABE7FA1C69A4A59E9AC1CB1E28923B3962D45C3B83C94BA45`
+
+> **免折腾提示**：不需要会用 `git`！直接点上方压缩包直链下载（若网络访问 GitHub 较慢，可开代理或用常用下载器拉取），**落盘后先核对 SHA-256 严格等于 `3CB76F3A7E352E9ABE7FA1C69A4A59E9AC1CB1E28923B3962D45C3B83C94BA45`** 再解压；然后把整个解压目录交给你的本机 AI（Claude Code / Antigravity / Cursor / Codex / Hermes / Trae）并复制下方提示词即可全自动跑通！
+<!-- DIRECT_DOWNLOAD_END -->
+
+
 > 适用对象：Claude Code、Antigravity、Hermes、Cursor、Codex 等 AI 编程助手。
 
 ---

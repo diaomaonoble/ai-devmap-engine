@@ -55,5 +55,10 @@ python devmap.py --root examples/open_bookstore search status
 
 > **想让 AI 把你自己公司的老数据库编译成一张 AI 开发地图？** 复制 [PROMPTS_FOR_AI.md](./PROMPTS_FOR_AI.md) 里的提示词即可！
 
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了时间，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有需要的朋友看到！  
+遇到问题或有改进想法，欢迎直接提 [Issue](https://github.com/diaomaonoble/ai-devmap-engine/issues) 或 PR。
+
 ## License
 MIT

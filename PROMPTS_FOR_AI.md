@@ -49,3 +49,7 @@
 2. 读取新生成的 `calibration/report.json`，重点给我汇报：`candidate_changes`（变更条数）、`conflicts`（技术类型冲突项）、`unmatched`（精确 ID 未匹配项）以及 `impact`（受影响的规则与操作）。
 3. 等我人工复核无误后，再决定是否启用该候选版本。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/ai-devmap-engine](https://github.com/diaomaonoble/ai-devmap-engine) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！
